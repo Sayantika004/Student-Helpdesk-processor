@@ -1,4 +1,4 @@
-# Student HelpDesk Automation System
+# Student HelpDesk Processor
 
 An AI-powered student support solution built with **UiPath Studio Web,
 UiPath AI Agents, UiPath Apps, and UiPath Maestro BPMN**. The system
@@ -150,9 +150,6 @@ version.
 -   Add dashboards and reports for helpdesk activity.
 -   Integrate additional university systems and communication channels.
 
-## Contributors
-
-Add the names of all project team members here.
 
 ## License
 
